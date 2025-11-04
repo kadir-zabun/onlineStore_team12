@@ -1,2 +1,0 @@
-# onlineStore
-Online Store Project
